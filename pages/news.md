@@ -4,6 +4,24 @@ title: News
 permalink: /news
 ---
 
+### December 23, 2026
+
+Welcome Haijun! Haijun Tang is joining as a postdoc having graduated from Guangxi Medical University in China in 2025 and then carried out a short postdoc at Southern Medical University in Guangzhou, China.
+
+### December 14, 2026
+
+Goodbye Shamitha! Congratulations on completing her MSc, with graduation later in the week.
+
+### November 3, 2026
+
+Welcome Rafaela! Rafaela Carolina dos Anjos Schmidt is a visiting student from Sao Paulo, Brazil. She will be here for six months, working on analyzing cell-free RNA for her MSc project.
+
+### October 31, 2026
+
+<img src="assets/img/donkey.jprg" alt="Donkey" width="600"/>
+
+Lunch one day in the lab.
+
 ### October 1, 2026
 
 Welcome Young! Young Song is a visiting scholar from Seoul National University Hospital, and she will be spending her sabbatical in the lab.

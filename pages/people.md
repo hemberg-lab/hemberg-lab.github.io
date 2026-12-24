@@ -19,6 +19,8 @@ permalink: /people
 
 <p style="text-align: center;">Shaokun (Stella) An, PhD (Postdoctoral fellow)</p>
 
+<p style="text-align: center;">Rafaela Carolina dos Anjos Schmidt (Visiting student)</p>
+
 <img src="assets/img/jeanna.jpg" alt="Jeanna Arbesfeld-Qui" width="200"/>
 
 <p style="text-align: center;">Jeanna Arbesfeld-Qui (PhD student)</p>
@@ -31,8 +33,6 @@ permalink: /people
 
 <p style="text-align: center;">Martin Hemberg, PhD (Principal investigator)</p>
 
-<p style="text-align: center;">Shamitha Kyathasandra Vishwanathavidyadhar (Research intern)</p>
-
 <img src="assets/img/alexa.jpeg" alt="Alexa Mitchell" width="200"/>
 
 <p style="text-align: center;">Alexa Mitchell, PhD (Postdoctoral fellow)</p>
@@ -44,6 +44,8 @@ permalink: /people
 <img src="assets/img/young.jpg" alt="Young Song" width="200"/>
 
 <p style="text-align: center;">Young Song, MD, PhD (Visiting scholar)</p>
+
+<p style="text-align: center;">Haijun Tang (Postdoctoral fellow)</p>
 
 <img src="assets/img/xiaokun.jpg" alt="Xiaokun Yang" width="200"/>
 
@@ -132,6 +134,8 @@ permalink: /people
 * Tilen Trselic
 
 * Muhammad Toseef
+
+* Shamitha Kyathasandra Vishwanathavidyadhar
 
 * Jennifer Westoby
 
